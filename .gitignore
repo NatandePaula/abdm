@@ -1,0 +1,9 @@
+/.phpunit.result.cache
+/.phpunit.cache/
+/.env
+/.env.*
+!/.env.example
+/SQL Banco.sql
+*.log
+*.bak
+*.orig
